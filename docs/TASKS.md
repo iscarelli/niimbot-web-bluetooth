@@ -11,6 +11,7 @@ and hardware confirmation is the maintainer's separate step.
 ## Active
 
 ## [ ] T-044  Harden CI/release supply chain and the local demo server
+Vikunja: 4396
 Why:     security sweep 2026-12-14 — release.yml holds `id-token: write` (npm publish) but runs floating action tags and `npm@latest`; demo/serve.mjs listens on every interface and its path check has a prefix hole.
 Files:   .github/workflows/ci.yml, .github/workflows/release.yml, .github/dependabot.yml (new), demo/serve.mjs, CHANGELOG.md
 Do:
