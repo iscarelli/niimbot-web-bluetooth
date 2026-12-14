@@ -5,6 +5,12 @@ All notable changes to this project are documented here. The format is based on
 [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+### Security
+- **T-044 — Harden CI/release supply chain and the local demo server** (2026-12-14):
+  the demo server (`demo/serve.mjs`) now listens on 127.0.0.1 only (it used to bind every
+  interface and serve the repo root, `.git` included, to the LAN) and its path check no
+  longer lets a sibling folder sharing the prefix through. CI/release actions are pinned
+  to commit SHAs, npm in the release job is pinned, and Dependabot watches the actions.
 ### Internal
 - **T-042 — Run the no-printer harnesses in CI on every push and PR** (2026-10-26):
   `.github/workflows/ci.yml` runs `node --check src/niimbot.js` and every
