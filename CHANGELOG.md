@@ -5,6 +5,8 @@ All notable changes to this project are documented here. The format is based on
 [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+
+## [2.7.0] - 2026-12-14
 ### Security
 - **T-044 — Harden CI/release supply chain and the local demo server** (2026-12-14):
   the demo server (`demo/serve.mjs`) now listens on 127.0.0.1 only (it used to bind every
@@ -1028,7 +1030,8 @@ All notable changes to this project are documented here. The format is based on
   (`v4`, 300 dpi), reverse-engineered protocol V4 documentation, and a standalone demo.
 - Multi-label batches print as one continuous job (no stop/retract between labels).
 
-[Unreleased]: https://github.com/iscarelli/niimbot-web-bluetooth/compare/v2.6.0...HEAD
+[Unreleased]: https://github.com/iscarelli/niimbot-web-bluetooth/compare/v2.7.0...HEAD
+[2.7.0]: https://github.com/iscarelli/niimbot-web-bluetooth/compare/v2.6.0...v2.7.0
 [2.6.0]: https://github.com/iscarelli/niimbot-web-bluetooth/compare/v2.5.0...v2.6.0
 [2.5.0]: https://github.com/iscarelli/niimbot-web-bluetooth/compare/v2.4.0...v2.5.0
 [2.4.0]: https://github.com/iscarelli/niimbot-web-bluetooth/compare/v2.3.1...v2.4.0
