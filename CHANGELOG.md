@@ -5,6 +5,11 @@ All notable changes to this project are documented here. The format is based on
 [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+### Internal
+- **T-045 — Always run the latest Node 26 in CI and release** (2026-12-27):
+  both workflows set `check-latest: true` on `actions/setup-node`; without it the
+  runner's cached, possibly outdated 26.x was used, missing security releases.
+  Not shipped to npm.
 
 ## [2.7.0] - 2026-12-14
 ### Security
